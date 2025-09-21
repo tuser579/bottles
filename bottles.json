@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "volume": "500ml",
+    "material": "Plastic",
+    "image": "https://www.walmart.com/ip/Aquafina-Purified-Bottled-Drinking-Water-16-9-oz-32-Pack-Bottles/20704081"
+  },
+  {
+    "id": 2,
+    "brand": "Evian",
+    "volume": "750ml",
+    "material": "Glass",
+    "image": "https://www.amazon.com/Evian-Natural-Spring-Water-bottle/dp/B01MXTSGLW"
+  },
+  {
+    "id": 3,
+    "brand": "Nestlé Pure Life",
+    "volume": "1L",
+    "material": "Plastic",
+    "image": "https://www.walmart.com/ip/Nestle-Pure-Life-Purified-Water-676-Fl-Ounce-16-9oz-40pk/2262725180"
+  },
+  {
+    "id": 4,
+    "brand": "Fiji",
+    "volume": "330ml",
+    "material": "Plastic",
+    "image": "https://www.amazon.com/FIJI-Natural-Artesian-Water-Bottle/dp/B000R6QREU"
+  },
+  {
+    "id": 5,
+    "brand": "Smartwater",
+    "volume": "600ml",
+    "material": "Plastic",
+    "image": "https://www.amazon.com/smartwater-vapor-distilled-premium-bottles/dp/B073WWZ22T"
+  }
+]
